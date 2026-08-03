@@ -26,7 +26,7 @@ Tools/Tech Stack
 Python, TensorFlow, Keras, Pandas, NumPy
 
 Report
-A full write-up of the methodology and findings is included: [link to your PDF report]
+A full write-up of the methodology and findings is included: [https://github.com/urvi18-cloud/aqi-lstm-forecasting/blob/main/AQI%20REPORT.pdf]
 
 Author
 Urvi Shethiya — LinkedIn
