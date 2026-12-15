@@ -19,7 +19,7 @@ Evaluated performance using RMSE and MAE
 Results
 
 RMSE: 22.85
-MAE: 31.35
+MAE: 14.04
 The model captures pollution trend patterns over time across the multi-year dataset
 
 Tools/Tech Stack
